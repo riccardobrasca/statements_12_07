@@ -1,0 +1,19 @@
+name = "statements_12_07"
+defaultTargets = ["Statements"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "599cfdfc8758de33186b134b3da34563305b7e9c"
+
+[[lean_lib]]
+name = "Statements"
