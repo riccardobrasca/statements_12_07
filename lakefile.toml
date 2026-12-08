@@ -1,5 +1,5 @@
 name = "statements_12_07"
-defaultTargets = ["Statements"]
+defaultTargets = ["Statements", "Comparison"]
 
 [leanOptions]
 autoImplicit = false
@@ -17,3 +17,9 @@ rev = "599cfdfc8758de33186b134b3da34563305b7e9c"
 
 [[lean_lib]]
 name = "Statements"
+
+[[lean_lib]]
+name = "Comparison"
+globs = ["Comparison.+"]
+[lean_lib.leanOptions]
+weak.linter.style.moduleDocstring = false
