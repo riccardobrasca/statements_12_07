@@ -5,6 +5,10 @@ arithmetic geometry (abc, Szpiro, Vojta, Mordell, Bombieri–Lang, Zilber–Pink
 Extended Riemann Hypothesis, Artin's conjecture, ...), together with a comparison
 against [formal-conjectures](https://github.com/google-deepmind/formal-conjectures).
 
+The statements come from
+[this post by `__alpoge__` on X](https://x.com/__alpoge__/status/2130080183470411888);
+the files in `Statements/` are unmodified.
+
 Nothing in `Statements/` is proved: each file defines a proposition `Statement` and
 ends with `theorem statement : Statement := sorry`.
 
