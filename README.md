@@ -36,9 +36,29 @@ proofs use no `sorry`; each file checks its axioms with `#print axioms`.
 | `Mathoverflow21003.mathoverflow_21003` | `FueterPolyaConjecture` | negation proved |
 | `SerreUniformity.serre_uniformity` | `SerreUniformityQuestion` | proved under an extra hypothesis |
 
-For Serre uniformity, formal-conjectures excludes CM curves by their $j$-invariant,
-while our statement uses the endomorphisms of the period lattice. The extra hypothesis
-is that a rational $j$-invariant outside the list of thirteen CM values implies our
-condition, which is the classification of rational CM $j$-invariants.
-
 The remaining 36 files have no counterpart in formal-conjectures that we could find.
+
+### Serre uniformity
+
+The two statements exclude CM curves in different ways. formal-conjectures asks that
+$j(E)$ is not one of the thirteen rational CM $j$-invariants. Our statement asks that the
+lattice $L$ with $g_2(L) = c_4/12$ and $g_3(L) = c_6/216$ has only integer multipliers: if
+$\alpha L \subseteq L$ then $\alpha \in \mathbb{Z}$. Since $\mathbb{C}/L \cong E(\mathbb{C})$,
+these $\alpha$ are the endomorphisms of $E$ over $\mathbb{C}$, so the condition says that
+$E$ has no complex multiplication.
+
+`Comparison/SerreUniformity.lean` proves that our statement gives the conclusion of
+formal-conjectures (every additive automorphism of $E[p]$ is induced by a Galois
+automorphism) for every curve over $\mathbb{Q}$ satisfying our condition and every prime
+$p > 2^{2^{161}}$.
+
+To obtain the formal-conjectures theorem one also needs that a curve over $\mathbb{Q}$
+whose $j$-invariant is not in the list satisfies our condition. This is a classical
+theorem: the $j$-invariant of a CM curve generates a field of degree the class number of
+its endomorphism ring, so it is rational only in class number one, and there are exactly
+thirteen imaginary quadratic orders of class number one (Baker, Heegner, Stark). It is not
+in Mathlib, so it appears as a hypothesis of `serre_uniformity_of_cm_classification`.
+
+So the formal-conjectures theorem does follow from ours mathematically, and what is
+missing in Lean is only this classification. The variant of formal-conjectures with the
+bound $37$ does not follow, since our bound is $2^{2^{161}}$.
