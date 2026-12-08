@@ -56,8 +56,12 @@ To obtain the formal-conjectures theorem one also needs that a curve over $\math
 whose $j$-invariant is not in the list satisfies our condition. This is a classical
 theorem: the $j$-invariant of a CM curve generates a field of degree the class number of
 its endomorphism ring, so it is rational only in class number one, and there are exactly
-thirteen imaginary quadratic orders of class number one (Baker, Heegner, Stark). It is not
-in Mathlib, so it appears as a hypothesis of `serre_uniformity_of_cm_classification`.
+thirteen imaginary quadratic orders of class number one (Baker, Heegner, Stark). See
+D. A. Cox, *Primes of the Form $x^2 + ny^2$*, Wiley, §7 (orders of class number one) and
+§11 ($j$-invariants and ring class fields), and J. H. Silverman, *Advanced Topics in the
+Arithmetic of Elliptic Curves*, GTM 151, Springer, Appendix A §3, which lists the thirteen
+$j$-invariants. It is not in Mathlib, so it appears as a hypothesis of
+`serre_uniformity_of_cm_classification`.
 
 So the formal-conjectures theorem does follow from ours mathematically, and what is
 missing in Lean is only this classification. The variant of formal-conjectures with the
