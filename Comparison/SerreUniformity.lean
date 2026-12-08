@@ -49,7 +49,7 @@ theorem hasFullTorsionAction_of_serreUniformityRatAbove {B : ℕ}
     {p : ℕ} (hp : p.Prime) (hB : B < p) : SerreUniformity.HasFullTorsionAction E p :=
   hasFullTorsionAction E p (h E p E.isUnit_Δ.ne_zero hE hp hB)
 
-theorem serre_uniformity (h : SerreUniformityQuestion.Statement)
+theorem serre_uniformity_of_cm_classification (h : SerreUniformityQuestion.Statement)
     (hCM : ∀ (E : WeierstrassCurve ℚ) [E.IsElliptic], E.j ∉ SerreUniformity.cmJInvariants →
       SerreUniformityQuestion.GaloisImages.WithoutComplexMultiplication E) :
     type_of% @SerreUniformity.serre_uniformity :=
@@ -65,9 +65,9 @@ info: 'Comparison.Serre.hasFullTorsionAction_of_serreUniformityRatAbove' depends
 #print axioms Comparison.Serre.hasFullTorsionAction_of_serreUniformityRatAbove
 
 /--
-info: 'Comparison.Serre.serre_uniformity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: 'Comparison.Serre.serre_uniformity_of_cm_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
 -/
 #guard_msgs in
-#print axioms Comparison.Serre.serre_uniformity
+#print axioms Comparison.Serre.serre_uniformity_of_cm_classification
 
 end Comparison.Serre
